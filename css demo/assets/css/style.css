@@ -27,5 +27,8 @@ body{
 }
 
 header.primary{
-    background: color #9c3618;
+    background-color:#9c3618;
+    color:ffffff;
+    text-align:center;
+    text-shadow:10px 10px
 }
