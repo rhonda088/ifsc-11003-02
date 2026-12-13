@@ -7,7 +7,13 @@ html {
 *:after {
   box-sizing: inherit;
 }
- 
+
+/* ---------------Responsive Images----------------- */
+
+img{
+    max-width:100%;
+}
+
  
 /* Skip link utility: hidden until focused */
 .visually-hidden {
@@ -35,30 +41,32 @@ body{
 }
 
 header.primary{
-    background-color:#9c3618;
-    color:ffffff;
+    background-color:#3b6b8b;
+    color: #ffffff;
     text-align:center;
-    text-shadow:1px 1px 20px
+    text-shadow:1px 1px 20px;
 }
 
-header.primary{
-    color:#ffffff;
+header.primary a {
+    color: #ffffff;
     text-decoration:none;
 }
 
 header.primary h1{
+    color: #ffffff;
     font-size:2.6rem;
     margin:0;
 }
 
 header.primary p.subtitle{
+    color: #ffffff;
     font-size:1.3rem;
     font-weight:bold;
-    margin:10px 0 20px
+    margin:10px 0 20px;
 }
 
 nav.primary ul{
-    background:red;
+    background:rgb(74, 139, 236);
     padding:0;
     display:flex;
     flex-direction:row;
@@ -73,7 +81,7 @@ nav.primary ul li{
 
 nav.primary ul li a {
     background-color:rgba(0,0,0,1);
-    padding: 5px 7.5px
+    padding: 5px 7.5px;
     display: block;
     border: 4px solid #000;
     border-radius: 8px;
@@ -82,6 +90,48 @@ nav.primary ul li a {
 
 nav.primary ul li a:hover {
     background-color:rgba(0,0,0,.8);
+}
+
+#content h2{
+    color: #3b638b;
+    border: 1px dotted #ccc;
+}
+
+#content p {
+    line-height:2;
+}
+
+#blog {
+    display:flex;
+    flex-direction:row;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap:20px;
+}
+
+
+#blog figure {
+    margin:0;
+}
+
+#blog .post{
+    box-shadow: 0 4px 8px rgba(0,0,0, .6);
+    padding:10px;
+    font-size:.8rem;
+    flex:1;
+}
+
+#blog h2 {
+    flex: 0 0 100%;
+}
+
+#blog time.post-date,#blog figcaption {
+    text-transform:uppercase;
+    font-size:.6 rem;
+}
+
+#blog a {
+    color:#3b638b;
 }
 
 /*-------Media Queries--------*/
