@@ -61,22 +61,24 @@ body{
 }
 
 #page-about header.primary {
-    background-color: red;
+    background-color: #672200;
 }
 
 header.primary{
-    background-color:#3b6b8b;
+    background-color:#672200;
     color: #ffffff;
     text-align:center;
     text-shadow:1px 1px 20px;
 }
 
 header.primary a {
+    background-color: #672200;
     color: #ffffff;
     text-decoration:none;
 }
 
 header.primary h1{
+    background-color: #672200;
     color: #ffffff;
     font-size:2.6rem;
     margin:0;
@@ -90,7 +92,7 @@ header.primary p.subtitle{
 }
 
 nav.primary ul{
-    background:rgb(74, 139, 236);
+    background:#672200 (74, 139, 236);
     padding:0;
     display:flex;
     flex-direction:row;
@@ -104,7 +106,7 @@ nav.primary ul li{
     }
 
 nav.primary ul li a {
-    background-color:rgba(0,0,0,1);
+    background-color:#000000(0,0,0,1);
     padding: 5px 7.5px;
     display: block;
     border: 4px solid #000;
@@ -113,12 +115,20 @@ nav.primary ul li a {
 }
 
 nav.primary ul li a:hover {
-    background-color:rgba(0,0,0,.8);
+    background-color:#661000 (0,0,0,.8);
 }
 
 #content h2{
-    color: #3b638b;
+    color: #663400;
     border: 1px dotted #ccc;
+}
+
+h3 {
+    color: #663400;
+}
+
+h4 {
+    color: #663400
 }
 
 #content p {
@@ -150,6 +160,7 @@ nav.primary ul li a:hover {
 }
 
 #blog h2 {
+    color: #663400;
     flex: 0 0 100%;
 }
 
@@ -162,94 +173,8 @@ nav.primary ul li a:hover {
     color:#3b638b;
 }
 
-#practice h2 {
-    color:#3b638b;
-    border-bottom:1px dotted #cccccc;
-}
-
-#practice h3 {
-    border-left:7.5px solid #3b638b;
-    padding-left:5px 0 5px 10px;
-}
-
-#practice a:link, #practice a:visited {
-    color:#3b638b;
-}
-
-#practice {
-    line height:1.6;
-}
-
-#practice table {
-    border:1px solid #cccccc;
-    width:100%;
-    border-collapse:collapse;
-}
-
-#practice td {
-    border:1px solid #cccccc;
-    padding:5px;
-}
-
-#practice tr:nth-child(odd) {
-    background-color:rgba(0, 0, 0, 0.1);
-}
-
-#practice td:nth-child(n+2) {
-    text-align:right;
-}
-
-#practice th {
-    background-color:#172635;
-    color:#ffffff;
-    padding:7.5px;
-}
-
-#practice caption {
-    font-weight:bold;
-    margin:10px;
-    font-size:1.3rem;
-}
-
-#practice ol {
-    list-style-type:lower-roman;
-}
-
-#practice ul ul {
-    color:red;
-}
-
-#practice dt {
-    font-weight:bold;
-    margin-top:20px;
-}
-
-dd + dt {
-    margin-top:20px;
-}
-
-#practice blockquote {
-    border:4x double #c0c0c0;
-    padding:20px 40px;
-    margin:40px 80px;
-    border-radius:30px 0;
-    background-color:#3b638b;
-    color:#fff;
-    text-shadow:1px 1px #000;
-}
-
-#practice blockquote cite {
-    display:block;
-    text-align:right;
-    margin-top:20px;
-}
-
-#practice dd {
-    margin:0;
-}
-
 aside[aria-label="Sidebar"] {
-    background-color:#172635;
+    background-color:#672200;
     color:#ffffff;
     padding: 20px 0;
 }
@@ -268,11 +193,12 @@ aside div.container a:last-child {
 }
 
 aside .widget footer {
+    background-color: #672200
     display:none;
 }
 
 footer.primary {
-    background-color:#3b638b;
+    background-color:#672200;
     padding:1px;
     color:#ffffff;
     text-align:center;
